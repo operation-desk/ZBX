@@ -1,1 +1,1 @@
-# zbx
+# ZABBIX
